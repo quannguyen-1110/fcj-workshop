@@ -34,7 +34,7 @@ The system helps increase revenue through online channels, reduces customer wait
 ### 3. Solution Architecture
 Coffee Cloud adopts a scalable containerized architecture on AWS to ensure high availability and cost efficiency. The ReactJS frontend is deployed on AWS Amplify with automatic CI/CD integration from Git repository. Backend services are containerized and deployed on AWS Elastic Beanstalk for easy scaling and management. Data is stored in DynamoDB for high performance, S3 for static assets, and Amazon Location Service for GPS tracking and delivery optimization. Authentication and authorization are managed by Amazon Cognito with multi-role support (Customer, Shipper, Admin). External payment services are integrated for secure transaction processing.
 
-![Coffee Cloud Platform Architecture](/images/2-Proposal/architecture_proposal.jpg)
+![Coffee Cloud Platform Architecture](../images/2-Proposal/architecture_proposal.jpg)
 
 ### AWS Services Used
 - **AWS Amplify**: Hosts ReactJS frontend with automatic CI/CD pipeline from Git repository.

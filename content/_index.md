@@ -27,7 +27,7 @@ chapter: false
 
 &emsp; **Internship Duration:** From 9/08/2025 to 12/24/2025
 
-![Your profile picture](/images/avatar.png)
+![Your profile picture](images/avatar.png)
 
 ### Report Content
 
